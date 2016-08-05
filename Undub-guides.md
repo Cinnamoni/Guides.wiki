@@ -12,6 +12,7 @@ Transfer these files to:
 ux0\patch\[TITLEID]\
 
 It should look like this:
+
 ux0\patch\[TITLEID]\se
 
 ux0\patch\[TITLEID]\voice
