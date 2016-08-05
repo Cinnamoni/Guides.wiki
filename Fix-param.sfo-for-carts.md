@@ -7,6 +7,8 @@ Open param.sfo in the HEX-editor and search for "TITLE_ID.VERSION" what follows 
 Which should be 30 31 2E 30 30 in our case (01.00).
 Edit the last 30 to 31 and save the file.
 
+Anything that makes the number higher is probably okay though.
+
 Use the sce_sys from moleculeshell as a base.
 Put icon0.png from your dumped game's sce_sys into moleculeshell's sce_sys overwriting it.
 Then put the edited param.sfo into molemoleculeshell's sce_sys and overwrite that one too.
