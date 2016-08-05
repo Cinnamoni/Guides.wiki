@@ -9,18 +9,23 @@ When you have your JP dump, you fortunately only need two folders from it. (Falc
 \se and \voice
 
 Transfer these files to:
-ux0\patch\[TITLEID]\
+
+* ux0\patch\[TITLEID]\
 
 It should look like this:
 
-ux0\patch\[TITLEID]\se
+* ux0\patch\[TITLEID]\se
 
-ux0\patch\[TITLEID]\voice
+* ux0\patch\[TITLEID]\voice
 
 PS: Put your Ys: Celceta of Memories cart inside your Vita now if you plan on using the cart.
 
-Copy the sce_sys folder from moleculeshell to ux0\patch\[TITLEID]\
+Copy the sce_sys folder from moleculeshell to 
+
+* ux0\patch\[TITLEID]\
+
 It should look like this:
-ux0\patch\[TITLEID]\sce_sys
+
+* ux0\patch\[TITLEID]\sce_sys
 
 Start the game! 
